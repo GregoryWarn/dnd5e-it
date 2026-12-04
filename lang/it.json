@@ -2494,14 +2494,16 @@
    },
     "Resistance": {
       "Falling": "Caduta",
+      "Magical": "Magia",
+      "Spells": "Incantesimi",
       "UniqueCategory": "Tipologie uniche"
     },
     "Scaling": {
-      "Half": "Ogni Altra Livello",
-      "HalfCantrip": "Scalabilità Mezzo Cantrip",
+      "Half": "Ogni Altro Livello",
+      "HalfCantrip": "Scalabilità Metà Trucchetto",
       "None": "Nessuna Scalabilità",
       "Whole": "Ogni Livello",
-      "WholeCantrip": "Scalabilità Cantrip"
+      "WholeCantrip": "Scalabilità Trucchetto"
     },
     "Title": "Danno",
     "Type": {
