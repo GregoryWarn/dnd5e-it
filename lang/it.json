@@ -2760,34 +2760,47 @@
         "D20": "Prove con D20",
         "Damage": "Tiri per Danni",
         "Healing": "Tiri Guarigione",
+        "HitPointDice": "Tiri Dadi Vita",
         "Save": "Tiri Salvezza"
       },
       "Label": "Modifica",
       "Title": "{effect} Modifica #{number}",
       "Type": {
         "Advantage": {
+          "Hint": "Aggiungi una fonte di vantaggio o svantaggio a un tiro di d20.",
           "Label": "Modalità vantaggio"
         },
         "Bonus": {
+          "Hint": "Aggiungi un bonus a un tiro.",
           "Label": "Bonus"
         },
         "DowngradeImmunityResistance": {
+          "Hint": "Quando applichi i danni, considera l'immunità del bersaglio come una resistenza e ignora la sua resistenza a un tipo di danno.",
           "Label": "Riduci Immunità e Resistenza"
         },
         "IgnoreImmunity": {
+          "Hint": "Quando applichi i danni, ignora l'immunità del bersaglio a un tipo di danno.",
           "Label": "Ignora Immunità"
         },
         "IgnoreResistance": {
+          "Hint": "Quando applichi i danni, ignora la resistenza del bersaglio a un tipo di danno.",
           "Label": "Ignora Resistenza"
         },
         "IgnoreVulnerability": {
+          "Hint": "Quando applichi i danni, ignora la vulnerabilità del bersaglio a un tipo di danno.",
           "Label": "Ignora Vulnerabilità"
         },
         "Maximum": {
-          "Label": "Massimo Tiro"
+          "Hint": "Imposta il valore massimo ottenibile con il dado principale.",
+          "Label": "Tiro Massimo"
         },
         "Minimum": {
-          "Label": "Minimo Tiro"
+          "Hint": "Imposta il valore minimo ottenibile con il dado principale.",
+          "Label": "Tiro Minimo"
+        },
+        "Modifier": {
+          "Hint": "Aggiungi modificatori ai dadi principali di un tiro, come «xo» o «rr».",
+          "Label": "Modificatore del tiro"
         }
       }
     },
