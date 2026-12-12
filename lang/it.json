@@ -3514,15 +3514,30 @@
   
   "DND5E.FORWARD": { 
     "FIELDS": {
-      "activity": {
-        "label": "Attività Innescata"
+      "forward": {
+        "label": "Attività da inoltrare",
+        "item": {
+          "label": "Oggetto di destinazione",
+          "hint": "Identificativo dell'oggetto, identificativo preceduto dal tipo oppure UUID dell'oggetto contenente l'attività. Verrà collegato automaticamente all'oggetto corrispondente sulla scheda del personaggio. Lascia vuoto per utilizzare questo oggetto."
+        },
+        "activity": {
+          "label": "Attività di destinazione",
+          "hint": "ID dell'attività presente nell'oggetto di destinazione. Se lasciato vuoto quando si seleziona un altro oggetto, l'attività verrà scelta al momento dell'utilizzo."
+        }
       }
-    },
-    "Hint": "Avvia un'altra attività su questo articolo con dettagli di consumo e ridimensionamento diversi.",
-    "Title": "Avanzamento",
+      },
+      "Target": {
+        "Activity": {
+          "Placeholder": "ID attività"
+        }
+      },
+    "Hint": "Attiva un'altra attività di questo oggetto o di un altro oggetto in tuo possesso, con modalità di consumo e progressione differenti.",
+    "Title": "Inoltra",
     "Warning": {
-      "NoActivity": "L'attività collegata deve essere configurata prima che l'attività di Avanzamento possa essere utilizzata."
-    }
+      "InvalidActivity": "L'attività {activity} dell'oggetto {item} fa riferimento a un'attività non disponibile ({targetActivity}) nell'oggetto {targetItem}.",
+      "ItemNotFound": "L'oggetto di destinazione {target} non è stato trovato sulla scheda di questo personaggio.",
+      "NoActivity": "È necessario configurare l'attività collegata prima di poter utilizzare l'attività Inoltra."
+      }
   },
   
   "DND5E.Faith": "Fede",
