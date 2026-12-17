@@ -2520,7 +2520,8 @@
       "Radiant": "Radiante",
       "Slashing": "Tagliente",
       "Thunder": "Tuono"
-    }
+    },
+    "Types": "Tipi di Danno"
   },
    
   "DND5E.Damage": "Danno",
@@ -2556,8 +2557,7 @@
   "DND5E.DamageRoll": "Tiro del Danno",
   "DND5E.DamageThreshold": "Soglia del Danno",
   "DND5E.DamageType": "Tipo di Danno",
-  "DND5E.DamageTypes": "Tipi di Danno",
-  
+   
   "DND5E.Dawn": "Alba",
   "DND5E.Day": "Giorno",
   "DND5E.DeathSave": "Tiri Salvezza Morte",
@@ -3726,6 +3726,7 @@
 "DND5E.HalfProficient": "Mezza Competenza",
 
 "DND5E.HEAL": {
+  "All": "Guarigione Completa",
   "FIELDS": {
     "healing": {
       "label": "Guarigione",
@@ -3787,7 +3788,14 @@
     "MaximumShort": "PF Max",
     "Temporary": "Punti Ferita Temporanei",
     "TemporaryShort": "PF Temp."
-  }
+  },
+  "Types": "Tipi di Guarigione"
+},
+
+"DND5E.HealingModification": {
+  "Label": "Modifica della guarigione",
+  "Hint": "Formule per i valori da aggiungere alla guarigione del tipo corrispondente applicata a questo personaggio. I valori negativi ridurranno la quantità di guarigione ricevuta.",
+  "Formatter": "Modifica della guarigione di {name}"
 },
 
 "DND5E.Height": "Altezza",
@@ -5925,6 +5933,28 @@
       "other": "Tratti",
       "title": "Tratti"
     },
+    "Healing": {
+      "Immunity": {
+        "one": "Annullamento Guarigione",
+        "other": "Annullamenti Guarigione",
+        "title": "Annullamento Guarigione"
+      },
+      "Modification": {
+        "one": "Modifica Guarigione",
+        "other": "Modifiche Guarigione",
+        "title": "Modifica Guarigione"
+      },
+      "Resistance": {
+        "one": "Dimezzamento Guarigione",
+        "other": "Dimezzamenti Guarigione",
+        "title": "Dimezzamento Guarigione"
+      },
+      "Vulnerability": {
+        "one": "Raddoppio Guarigione",
+        "other": "Raddoppi Guarigione",
+        "title": "Raddoppio Guarigione"
+      }
+    },
     "Language": {
       "one": "Lingua",
       "other": "Lingue",
@@ -7083,8 +7113,8 @@
 "SETTINGS.5eNoAdvancementsL": "Non chiedere per l'avanzamento di livello o per la creazione del personaggio.",
 "SETTINGS.5eNoConcentrationN": "Disabilita tracciamento concentrazione",
 "SETTINGS.5eNoConcentrationL": "Disabilita il tracciamento automatico della concentrazione dal sistema.",
-"SETTINGS.5eNoExhaustionN": "Disattiva automazione Indebolimento",
-"SETTINGS.5eNoExhaustionL": "Disattiva l'automazione degli effetti dell'indebolimento del sistema.",
+"SETTINGS.5eNoConditionsN": "Disattiva automazione Condizione",
+"SETTINGS.5eNoConditionsL": "Disattiva l'automazione degli effetti della Condizione.",
 "SETTINGS.5eGridAlignedSquareTemplatesL": "Quando i modelli quadrati vengono creati come risultato del lancio di un incantesimo o dell'uso di un oggetto, saranno allineati alla griglia e non potranno essere ruotati.",
 "SETTINGS.5eGridAlignedSquareTemplatesN": "Modelli quadrati allineati alla griglia",
 "SETTINGS.DND5E": {
